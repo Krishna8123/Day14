@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "W:\\ACTR\\Day14\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFEE663D-6B50-470C-A8D6-9074D65D5398}|MVC_Repo\\MVC_Repo.csproj|w:\\actr\\day14\\mvc_repo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFEE663D-6B50-470C-A8D6-9074D65D5398}|MVC_Repo\\MVC_Repo.csproj|solutionrelative:mvc_repo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFEE663D-6B50-470C-A8D6-9074D65D5398}|MVC_Repo\\MVC_Repo.csproj|w:\\actr\\day14\\mvc_repo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFEE663D-6B50-470C-A8D6-9074D65D5398}|MVC_Repo\\MVC_Repo.csproj|solutionrelative:mvc_repo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFEE663D-6B50-470C-A8D6-9074D65D5398}|MVC_Repo\\MVC_Repo.csproj|w:\\actr\\day14\\mvc_repo\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFEE663D-6B50-470C-A8D6-9074D65D5398}|MVC_Repo\\MVC_Repo.csproj|solutionrelative:mvc_repo\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "W:\\ACTR\\Day14\\MVC_Repo\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "MVC_Repo\\Repositories\\IRepository.cs",
+              "ToolTip": "W:\\ACTR\\Day14\\MVC_Repo\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "MVC_Repo\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T10:31:43.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "W:\\ACTR\\Day14\\MVC_Repo\\Program.cs",
+              "RelativeDocumentMoniker": "MVC_Repo\\Program.cs",
+              "ToolTip": "W:\\ACTR\\Day14\\MVC_Repo\\Program.cs",
+              "RelativeToolTip": "MVC_Repo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T08:05:36.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "W:\\ACTR\\Day14\\MVC_Repo\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVC_Repo\\Controllers\\HomeController.cs",
+              "ToolTip": "W:\\ACTR\\Day14\\MVC_Repo\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVC_Repo\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAwwDAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T08:02:43.912Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

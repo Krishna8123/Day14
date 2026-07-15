@@ -1,0 +1,6 @@
+@CRUD_WebAPI_Async_HostAddress = http://localhost:5255
+
+GET {{CRUD_WebAPI_Async_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

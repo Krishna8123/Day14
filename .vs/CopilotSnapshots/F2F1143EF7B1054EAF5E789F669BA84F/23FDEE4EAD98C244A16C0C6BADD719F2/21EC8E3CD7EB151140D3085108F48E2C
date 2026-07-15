@@ -1,0 +1,98 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using MVC_Repo.Models;
+using MVC_Repo.Repositories;
+using MVC_Repo.Services;
+using System.Diagnostics;
+
+namespace MVC_Repo.Controllers
+{
+    public class HomeController : Controller
+    {
+        private readonly IEmployeeRepository _repo;
+
+        public HomeController(IEmployeeRepository repo)
+        {
+            _repo = repo;
+        }
+
+        public IActionResult Index()
+        {
+            var emps = _repo.GetAll();
+            return View(emps);
+        }
+
+        public IActionResult Privacy()
+        {
+            return View();
+        }
+
+        [HttpGet]
+        public IActionResult Create()
+        {
+            return View();
+        }
+
+        [HttpPost]
+        public IActionResult Create(Employee emp)
+        {
+            if (emp != null && ModelState.IsValid)
+            {
+                _repo.Add(emp);
+                _repo.Save();
+                return RedirectToAction("Index");
+            }
+            return View(emp);
+        }
+
+        [HttpGet]
+        public IActionResult Edit(int id)
+        {
+            var emp = _repo.Get(id);
+            if (emp == null) return NotFound();
+            return View(emp);
+        }
+
+        [HttpPost]
+        public IActionResult Edit(int id, Employee emp)
+        {
+            if (emp != null && ModelState.IsValid)
+            {
+                var exist = _repo.Get(id);
+                if (exist == null) return NotFound();
+                exist.Name = emp.Name;
+                exist.Salary = emp.Salary;
+                _repo.Update(exist);
+                _repo.Save();
+                return RedirectToAction("Index");
+            }
+            return View(emp);
+        }
+
+        [HttpGet]
+        public IActionResult Delete(int id)
+        {
+            var emp = _repo.Get(id);
+            if (emp == null) return NotFound();
+            return View(emp);
+        }
+
+        [HttpPost]
+        public IActionResult Delete(int id, Employee emp)
+        {
+            var exist = _repo.Get(id);
+            if (exist != null)
+            {
+                _repo.Remove(exist);
+                _repo.Save();
+                return RedirectToAction("Index");
+            }
+            return View(emp);
+        }
+
+        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
+        public IActionResult Error()
+        {
+            return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+        }
+    }
+}

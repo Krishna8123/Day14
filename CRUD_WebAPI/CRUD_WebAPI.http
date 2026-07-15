@@ -1,0 +1,37 @@
+@CRUD_WebAPI_HostAddress = http://localhost:5049
+
+GET {{CRUD_WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{CRUD_WebAPI_HostAddress}}/api/Employee
+Accept: application/json
+
+###
+GET {{CRUD_WebAPI_HostAddress}}/api/Employee/1
+Accept: application/json
+
+###
+POST {{CRUD_WebAPI_HostAddress}}/api/Employee
+Content-Type: application/json
+{
+  "name": "John Doe",
+  "position": "Software Engineer",
+  "department": "IT",
+  "salary": 75000
+}
+
+###
+PUT {{CRUD_WebAPI_HostAddress}}/api/Employee/3
+Content-Type: application/json
+{
+  "id": 3,
+  "name": "Jane Smith",
+  "position": "Senior Software Engineer",
+  "department": "IT",
+  "salary": 90000
+}
+
+###
+DELETE {{CRUD_WebAPI_HostAddress}}/api/Employee/3
+Accept : Application/json

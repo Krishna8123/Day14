@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CRUD_WebAPI/CRUD_WebAPI.csproj" />
+  <Project Path="CRUD_WebAPI_Async/CRUD_WebAPI_Async.csproj" />
+  <Project Path="MVC_CRUD/MVC_CRUD.csproj" />
+  <Project Path="MVC_Repo/MVC_Repo.csproj" />
+</Solution>
